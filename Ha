@@ -1,0 +1,82 @@
+<!DOCTYPE html><html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Your Name | Links</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: linear-gradient(135deg, #0f0f0f, #1a1a1a);
+      color: #fff;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+    }
+    .card {
+      background: #121212;
+      border-radius: 16px;
+      padding: 24px;
+      width: 100%;
+      max-width: 360px;
+      text-align: center;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.6);
+    }
+    .avatar {
+      width: 96px;
+      height: 96px;
+      border-radius: 50%;
+      background: #333;
+      margin: 0 auto 12px;
+    }
+    h1 {
+      margin: 8px 0 4px;
+      font-size: 22px;
+    }
+    p {
+      margin: 0 0 16px;
+      font-size: 14px;
+      color: #aaa;
+    }
+    .link {
+      display: block;
+      text-decoration: none;
+      color: #fff;
+      background: #1f1f1f;
+      padding: 14px;
+      border-radius: 12px;
+      margin: 10px 0;
+      transition: transform 0.15s ease, background 0.15s ease;
+    }
+    .link:hover {
+      background: #2a2a2a;
+      transform: scale(1.02);
+    }
+    .live {
+      background: #b30000;
+    }
+    .live:hover {
+      background: #d40000;
+    }
+    footer {
+      margin-top: 16px;
+      font-size: 12px;
+      color: #666;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div class="avatar"></div>
+    <h1>Your Name</h1>
+    <p>Streamer • Creator • Anime edits</p><a class="link live" href="https://discord.gg/YOURINVITE" target="_blank">🔴 Live on Discord</a>
+<a class="link" href="https://www.youtube.com/@yourchannel" target="_blank">▶️ YouTube</a>
+<a class="link" href="https://www.twitch.tv/yourname" target="_blank">🎮 Twitch</a>
+<a class="link" href="https://www.tiktok.com/@yourname" target="_blank">🎵 TikTok</a>
+
+<footer>Made by you ✨</footer>
+
+  </div>
+</body>
+</html>
